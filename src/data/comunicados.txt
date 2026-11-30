@@ -1,5 +1,11 @@
 ---
 DATA: 30/11/2026
+TITULO: Cardápio
+AUTOR: Miss Jéssica
+CATEGORIA: aviso
+CONTEUDO: Segue o cardápio dessa e da próxima semana! Ótima semana para todos! CARDÁPIO INTEGRAL MB VILA VALQUEIRE DEZEMBRO 26.pdf PDF (486.9 KB)
+---
+DATA: 30/11/2026
 TITULO: Segunda Chamada das Avaliações AV3 - Terceiro Trimestre
 AUTOR: Coordenação Pedagógica
 CATEGORIA: avaliacao
