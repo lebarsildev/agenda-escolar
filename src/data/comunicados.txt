@@ -1,4 +1,10 @@
 ---
+DATA: 26/11/2026
+TITULO: Recado importante
+AUTOR: Miss Jéssica
+CATEGORIA: tarefa
+CONTEUDO: Estamos nos aproximando de dois momentos especiais em nossa escola! Seguem os principais lembretes: 📖 27/11 – 2ª Feira Literária Manhã: visitação às 11h. às 13h Tarde: das 16h30 às 19h. Amanhã não haverá Drop off (deixar a criança de carro) na escola Contação de histórias gratuita com o projeto Era Uma Vez, inspirado na obra Menina Bonita do Laço de Fita. 🖊️ 28/11 – Tarde de Autógrafos do SuperAutor 13h às 14h30: Year 1 e Year 2 (manhã e tarde). 14h30: Atração especial da Livraria Ler & Criar. 15h às 16h30: Year 3 (manhã e tarde) e Year 4. 📍 Local: Sala do Year 2: Year 1 e Year 3. Sala do Year 4: Year 2 e Year 4. 👕 Atenção: Pedimos que todos os alunos estejam devidamente uniformizados no dia da tarde de autógrafos. Será uma alegria compartilhar esses momentos de incentivo à leitura, criatividade e valorização das produções das nossas crianças! Contamos com a presença de vocês! Miss Jéssica ❤️
+---
 DATA: 25/11/2026
 TITULO: Critérios Avaliativos AV3 de Artes
 AUTOR: Escola
