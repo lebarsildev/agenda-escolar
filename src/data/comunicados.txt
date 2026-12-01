@@ -1,5 +1,11 @@
 ---
 DATA: 01/12/2026
+TITULO: Comunicado – Spirit Week
+AUTOR: Miss Jéssica
+CATEGORIA: avaliacao
+CONTEUDO: Na próxima semana, de 07 a 11 de dezembro, realizaremos em nossa escola a Spirit Week, uma semana especial, cheia de criatividade para celebrarmos juntos o encerramento do nosso ano letivo. Cada dia contará com uma proposta temática divertida, pensada para promover a expressão individual e momentos leves para nossas crianças. Em anexo também está o cronograma completo com as propostas de cada dia para que possam se organizar. Ressaltamos que a participação é totalmente opcional. Caso o aluno ou a família não deseje participar das propostas ,não haverá nenhum problema. O aluno poderá frequentar as aulas normalmente,sem qualquer prejuízo. Segunda -Feira: Os alunos poderão vir com fantasia ou blusa de seu Herói/personagem favorito(Quem desejar, pode vir de princesa/personagem favorita) Terça -Feira Os alunos poderão vir com roupas que não combinam,usando diferentes cores,estilos,estampas... -Quarta Feira::O aluno deverá usar sua criatividade para mostrar seu orgullho em ser um estudante Maple Bear e vir com as cores que remetam a escola,acessórios com ursos,folhas Maple... Quinta -Feira: Os alunos poderão vir com roupa de time ou esporte favorito. Sexta- Feira:Os alunos poderão vir com roupas de cores ou estampa que remeta o Natal 75a776dc-ca6d-43b7-bcda-03473c652772.webp Image
+---
+DATA: 01/12/2026
 TITULO: Student-Led Conference – SLC 2026
 AUTOR: Coordenação Pedagógica
 CATEGORIA: calendario
