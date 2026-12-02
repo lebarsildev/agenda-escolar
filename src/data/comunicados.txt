@@ -1,4 +1,10 @@
 ---
+DATA: 02/12/2026
+TITULO: ALIMENTAÇÃO 2027
+AUTOR: Escola
+CATEGORIA: aviso
+CONTEUDO: Prezados responsáveis, A contratação da alimentação junto à nossa cozinha parceira Alimenttar já está disponível e contratando ainda esse mês é possível parcelar o valor anual em até 12 vezes. Para contratar basta abrir o arquivo em anexo e clicar no formulário de contratação. Lembrando que a contratação da alimentação é obrigatória para alunos da educação infantil (Bear Care ao Senior Kindergarten) e opcional para alunos do ensino fundamental (a partir do Year 1). alimenttar contratação 2027_MapleBear_Valqueire PDF (560.2 KB)
+---
 DATA: 01/12/2026
 TITULO: Comunicado – Spirit Week
 AUTOR: Miss Jéssica
