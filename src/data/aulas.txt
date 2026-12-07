@@ -1,4 +1,12 @@
 ---
+DATA: 2026-12-03
+PROFESSOR: Misses Thayná e Patrícia
+PERIODO: tarde
+MATERIA: 🧘 Após o lanche, realizamos um momento de volta à calma para i | Após o lanche, realizamos um momento de volta à calma para iniciarmos a aula.
+MATERIA: ✏️ PLA (Língua Portuguesa) | Na aula de hoje, finalizamos a leitura compartilhada do livro De Cabeça para Baixo, de Ricardo da Cunha Lima. Durante a leitura, realizamos atividades de interpretação e análise dos poemas, retomando suas principais características. Em seguida, aprofundamos nossos conhecimentos sobre o poema visual, compreendendo como a disposição das palavras e das imagens no espaço contribui para a construção do sentido do poema. Para consolidar as aprendizagens, os alunos realizaram uma atividade na qual criaram seus próprios poemas visuais, explorando diferentes possibilidades de organização das palavras e de expressão artística.
+MATERIA: ⚽ Música | Aula de Música com a Miss Michelle. Organização da sala: Organizamos os materiais e o espaço coletivo para a aula de Educação Física.
+MATERIA: ⚽ Educação Física | Aula de Educação Física com Mister Paulo. Saída Desejamos uma ótima tarde a todos! 💜
+---
 DATA: 2026-12-04
 PROFESSOR: Misses Thayná e Patrícia
 PERIODO: tarde
