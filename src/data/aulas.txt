@@ -1,4 +1,11 @@
 ---
+DATA: 2026-12-08
+PROFESSOR: Ms. Mari e Mr. Igor
+PERIODO: manhã
+MATERIA: 🧘 Após o lanche, realizamos um momento de volta à calma para i | Após o lanche, realizamos um momento de volta à calma para iniciarmos a aula.
+MATERIA: ✏️ Geografia | Dando continuidade aos nossos estudos sobre cidadania, democracia, eleições e a importância do voto, realizamos a leitura compartilhada do livro Eleição dos Bichos. Inspirados pela história, os alunos assumiram o papel de diferentes animais candidatos e elaboraram suas próprias campanhas eleitorais, apresentando ideias e propostas. Foi um momento muito divertido e significativo, que possibilitou vivenciar, de maneira lúdica, alguns aspectos do processo democrático. Momento especial: Também tivemos a oportunidade de prestigiar a apresentação teatral da turma do JK, The Three Little Pigs (Os Três Porquinhos). Foi um momento de muita alegria, integração e valorização do trabalho dos nossos pequenos colegas. Organização da sala: Ao final das atividades, organizamos os materiais e o espaço coletivo para a aula de Educação Física.
+MATERIA: ⚽ Educação Física | Aula de Educação Física com Mister Paulo. Saída Desejamos uma ótima tarde a todos! 💜
+---
 DATA: 2026-12-07
 PROFESSOR: Misses Thayná e Patrícia
 PERIODO: tarde
