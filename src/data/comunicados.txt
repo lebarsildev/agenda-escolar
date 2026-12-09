@@ -1,4 +1,10 @@
 ---
+DATA: 30/11/2026
+TITULO: Boa tarde, Responsáveis! Segue o cardápio dessa e da próxima semana! Ótima semana para todos!
+AUTOR: Escola
+CATEGORIA: aviso
+CONTEUDO: Boa tarde, Responsáveis! Segue o cardápio dessa e da próxima semana! Ótima semana para todos!
+---
 DATA: 09/12/2026
 TITULO: Visita do Papai Noel🎅🎄
 AUTOR: Escola
