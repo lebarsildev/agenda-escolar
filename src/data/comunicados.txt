@@ -1,4 +1,10 @@
 ---
+DATA: 09/12/2026
+TITULO: Visita do Papai Noel🎅🎄
+AUTOR: Escola
+CATEGORIA: aviso
+CONTEUDO: Visita do Papai Noel🎅🎄
+---
 DATA: 08/12/2026
 TITULO: Visita do Papai Noel🎅🎄
 AUTOR: Miss Jéssica
