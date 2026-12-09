@@ -1,4 +1,11 @@
 ---
+DATA: 2026-12-07
+PROFESSOR: Ms. Mari e Mr. Igor
+PERIODO: manhã
+MATERIA: 🧘 Após o lanche, realizamos um momento de volta à calma para i | Após o lanche, realizamos um momento de volta à calma para iniciarmos a aula.
+MATERIA: ✏️ PLA (Língua Portuguesa) | Dando continuidade aos nossos estudos sobre poesia, aprendemos sobre as características e a estrutura do poema diamante. Revisamos as classes gramaticais (substantivos, adjetivos e verbos) e os alunos produziram seus próprios poemas com o tema “Minha escola”, desenvolvendo a criatividade e a expressão escrita. Em seguida, realizamos uma atividade de análise textual a partir do livro O Poder da Natureza. Os alunos conheceram a estrutura poética do agalopado e identificaram seu esquema de rimas, utilizando as letras do alfabeto para representar os sons semelhantes ao final dos versos. Durante a atividade, também retomamos os conhecimentos sobre a classificação das palavras quanto à sílaba tônica, a acentuação gráfica e a formação de substantivos abstratos derivados de adjetivos, por meio dos sufixos -ez e -eza.
+MATERIA: ✏️ História | Demos continuidade aos nossos estudos sobre os fluxos migratórios internos do Brasil, conhecendo os principais fatores que impulsionaram a migração nordestina para a Amazônia. Abordamos o primeiro e o segundo ciclos da borracha, a construção da Rodovia Transamazônica e a relação entre as atividades econômicas. Como atividade, os alunos representaram, por meio de ilustrações e legendas, os diferentes momentos desses movimentos migratórios, estabelecendo relações entre os acontecimentos históricos e os deslocamentos populacionais. Organização da sala: Ao final das atividades, organizamos os materiais e o espaço coletivo para a saída. Saída Desejamos uma ótima semana a todos! 💜
+---
 DATA: 2026-12-08
 PROFESSOR: Misses Thayná e Patrícia
 PERIODO: tarde
