@@ -1,4 +1,10 @@
 ---
+DATA: 08/12/2026
+TITULO: Visita do Papai Noel🎅🎄
+AUTOR: Miss Jéssica
+CATEGORIA: atividade
+CONTEUDO: Boa noite, Responsáveis!! Com muita alegria, informamos que ,para encerrar nosso ano letivo ,sexta-feira ,nossos alunos receberão uma visita muito especial: o Papai Noel! 🎅 Nesse dia, ele estará em nossa escola para um momento cheio de encanto e alegria e irá tirar fotos com todas as nossas turminhas, registrando essa lembrança tão especial. As famílias que desejarem poderão preparar, em casa, uma cartinha com os pedidos, desenhos ou mensagens das crianças e enviá-la para que seja entregue pessoalmente ao Papai Noel. Estamos preparando tudo com muito carinho para tornar esse momento ainda mais mágico e inesquecível para os nossos pequenos!
+---
 DATA: 02/12/2026
 TITULO: ALIMENTAÇÃO 2027
 AUTOR: Escola
